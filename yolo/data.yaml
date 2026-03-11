@@ -1,0 +1,8 @@
+path: fire_smoke_large
+
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 2
+names: ['fire', 'smoke']
